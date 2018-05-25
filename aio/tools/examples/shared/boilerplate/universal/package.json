@@ -4,14 +4,14 @@
   "license": "MIT",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "build:ssr": "npm run build:client-and-server-bundles && npm run webpack:server",
+    "build:ssr": "node init && npm run build:client-and-server-bundles && npm run webpack:server",
     "serve:ssr": "node dist/server.js",
-    "build:client-and-server-bundles": "ng build --prod && ng run angular.io-example:server",
+    "build:client-and-server-bundles": "node init && ng build --prod && ng run angular.io-example:server",
     "webpack:server": "webpack --config webpack.server.config.js --progress --colors"
   },
   "private": true,
@@ -32,7 +32,7 @@
     "core-js": "^2.5.4",
     "rxjs": "^6.0.0",
     "web-animations-js": "^2.3.1",
-    "zone.js": "^0.8.24"    
+    "zone.js": "^0.8.24"
   },
   "devDependencies": {
     "@angular/cli": "^6.0.0",
