@@ -15,7 +15,6 @@ pubspec.lock
 *.swo
 modules/.settings
 .bazelrc
-.vscode
 modules/.vscode
 
 # Don't check in secret files
@@ -30,3 +29,4 @@ yarn-error.log
 
 # rollup-test output
 /modules/rollup-test/dist/
+config.bat
